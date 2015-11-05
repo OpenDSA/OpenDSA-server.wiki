@@ -209,4 +209,4 @@ administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>vagrant halt</b><br />
 </td>
 </tr>
 </table>
-</div>x
+</div>

@@ -14,7 +14,7 @@
 
 <p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Creating New Virtual Machine</p>
 
-<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Downloading vagrantfile and Virtual Machine Configuration Script Shell</p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Downloading Virtual Machine Configuration Script Shell</p>
 
 <p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuring Permissions for Virtual Machine Configuration Script Shell</p>
 

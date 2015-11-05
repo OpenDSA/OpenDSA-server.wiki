@@ -12,11 +12,9 @@
 
 <p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Create Vagrant Machine Folders</p>
 
-<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Installing Precise32 Box</p>
-
 <p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Creating New Virtual Machine</p>
 
-<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Downloading Virtual Machine Configuration Script Shell</p>
+<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Downloading vagrantfile and Virtual Machine Configuration Script Shell</p>
 
 <p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuring Permissions for Virtual Machine Configuration Script Shell</p>
 
@@ -71,40 +69,14 @@ administrator@host01:~/Vagrant/Projects/OpenDSA$<br />
 </tr>
 </table>
 
-<h2>Installing trusty64 Box</h2>
-
-<p>Vagrant provides many ready-made boxes, in our case; we will use the ready-made box called trusty64, we need to download and install trusty64 box in our vagrant installation.</p>
-
-<table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
-<tr>
-<td>
-administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>vagrant box add trusty64 http://files.vagrantup.com/trusty64.box --provider virtualbox</b><br />
-Downloading or copying the box...<br />
-Extracting box...te: 5410k/s, Estimated time remaining: --:--:--)<br />
-Successfully added box 'trusty64' with provider 'virtualbox'!<br />
-</td>
-</tr>
-</table>
-
-<p>To validate our installation, we should to check the list of installed boxes.</p>
-
-<table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
-<tr>
-<td>
-administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>vagrant box list</b><br />
-trusty64 (virtualbox)<br />
-</td>
-</tr>
-</table>
-
 <h2>Creating New Virtual Machine</h2>
 
-<p>We should initialize new virtual machine for our usage based on the trusty64 box we installed earlier, from the folder already created for this virtual machine OpenDSA, we should initialize the virtual machine there.</p>
+<p>We should create new virtual machine for our usage based on the trusty64 box, to do so we will download vagrantfile in the folder already created for this virtual machine OpenDSA, we should initialize the virtual machine there.</p>
 
 <table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
 <tr>
 <td>
-administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>vagrant init trusty64</b><br />
+administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>wget https://raw.github.com/saasbook/courseware/master/vm-setup/configure-image-0.10.3.sh</b><br />
 A `Vagrantfile` has been placed in this directory. You are now<br />
 ready to `vagrant up` your first virtual environment! Please read<br />
 the comments in the Vagrantfile as well as documentation on<br />

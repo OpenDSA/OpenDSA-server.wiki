@@ -76,7 +76,7 @@ administrator@host01:~/Vagrant/Projects/OpenDSA$<br />
 <table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
 <tr>
 <td>
-administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>wget https://raw.github.com/saasbook/courseware/master/vm-setup/configure-image-0.10.3.sh</b><br />
+administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>wget https://raw.githubusercontent.com/OpenDSA/OpenDSA-server/NewKA/Vagrantfile</b><br />
 A `Vagrantfile` has been placed in this directory. You are now<br />
 ready to `vagrant up` your first virtual environment! Please read<br />
 the comments in the Vagrantfile as well as documentation on<br />

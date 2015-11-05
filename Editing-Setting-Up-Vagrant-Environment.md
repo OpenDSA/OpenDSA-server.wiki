@@ -87,16 +87,16 @@ Vagrantfile<br />
 </tr>
 </table>
 
-<p>Initializing virtual machine here means vagrant will create new vagrant file in this folder called Vagrantfile, this file will contain any custom settings you want to add on the virtual machine like amount of memory, networking, shared folders, settings … Anything specified here will override the defaults.</p>
+<p>Vagrantfile will contain any custom settings you want to add on the virtual machine like amount of memory, networking, shared folders, settings … Anything specified here will override the defaults.</p>
 
 <h2>Downloading Virtual Machine Configuration Script Shell</h2>
 
-<p>We need to download this file to execute it inside the newly created virtual machine, currently we have file version configure-image-0.10.3.sh, and we will download it directly inside the virtual machine folder in the host so it will be already shared inside our guest virtual machine.</p>
+<p>We need to download this file to execute it inside the newly created virtual machine, currently we have file version OpenDSA-server-Provisioning.sh, and we will download it directly inside the virtual machine folder in the host so it will be already shared inside our guest virtual machine.</p>
 
 <table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
 <tr>
 <td>
-administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>wget</b> <b>https://raw.github.com/saasbook/courseware/master/vm-setup/configure-image-0.10.3.sh</b><br />
+administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>wget</b> <b>https://raw.githubusercontent.com/OpenDSA/OpenDSA-server/NewKA/OpenDSA-server-Provisioning.sh</b><br />
 </td>
 </tr>
 </table>
@@ -108,7 +108,7 @@ administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>wget</b> <b>https://raw.gith
 <table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
 <tr>
 <td>
-administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>chmod</b><b> +x configure-image-0.10.3.sh</b><br />
+administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>chmod</b><b> +x OpenDSA-server-Provisioning.sh</b><br />
 </td>
 </tr>
 </table>

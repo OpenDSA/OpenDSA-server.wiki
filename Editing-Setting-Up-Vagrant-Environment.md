@@ -190,7 +190,7 @@ Enter password to be used for sudo commands:<b>vagrant</b><br />
 </td>
 </tr>
 </table>
-Complete mysql installation steps, you will need to provide root password. Also folow the instruction to create Django admin account.
+Complete MySQL installation steps, you will need to provide root password. Also folow the instruction to create Django admin account.
 
 <h2>Access OpenDSA-server</h2>
 

@@ -185,7 +185,7 @@ administrator@host01:~/Vagrant/Projects/OpenDSA$<br />
 <table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
 <tr>
 <td>
-vagrant@precise32:~$ <b>/vagrant/OpenDSA-server-Provisioning.sh</b><br />
+vagrant@trusty64:~$ <b>/vagrant/OpenDSA-server-Provisioning.sh</b><br />
 Enter password to be used for sudo commands:<b>vagrant</b><br />
 </td>
 </tr>

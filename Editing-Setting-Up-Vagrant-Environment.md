@@ -185,11 +185,15 @@ administrator@host01:~/Vagrant/Projects/OpenDSA$<br />
 <table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
 <tr>
 <td>
-vagrant@precise32:~$ <b>/vagrant/configure-image-0.10.3.sh</b><br />
+vagrant@precise32:~$ <b>/vagrant/OpenDSA-server-Provisioning.sh</b><br />
 Enter password to be used for sudo commands:<b>vagrant</b><br />
 </td>
 </tr>
 </table>
+
+<h2>Suspending and Shutting Down Virtual Machine</h2>
+
+<p>After you finish your working, you need either to suspend and resume your virtual machine or turn it off; you can use one of the following commands upon your choice.</p>
 
 <h2>Suspending and Shutting Down Virtual Machine</h2>
 

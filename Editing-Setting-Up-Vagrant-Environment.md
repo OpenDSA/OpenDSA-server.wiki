@@ -29,7 +29,7 @@
 <table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
 <tr>
 <td>
-administrator@host01:~$ <b>sudo</b><b>apt-get install vagrant</b><br />
+administrator@host01:~$ <b>sudo</b><b> apt-get install vagrant</b><br />
 [sudo] password for administrator: <br />
 Reading package lists... Done<br />
 Building dependency tree       <br />
@@ -71,17 +71,17 @@ administrator@host01:~/Vagrant/Projects/OpenDSA$<br />
 </tr>
 </table>
 
-<h2>Installing Precise32 Box</h2>
+<h2>Installing trusty64 Box</h2>
 
-<p>Vagrant provides many ready-made boxes, in our case; we will use the ready-made box called precise32, we need to download and install precise32 box in our vagrant installation.</p>
+<p>Vagrant provides many ready-made boxes, in our case; we will use the ready-made box called trusty64, we need to download and install trusty64 box in our vagrant installation.</p>
 
 <table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
 <tr>
 <td>
-administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>vagrant box add precise32 http://files.vagrantup.com/precise32.box --provider virtualbox</b><br />
+administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>vagrant box add trusty64 http://files.vagrantup.com/trusty64.box --provider virtualbox</b><br />
 Downloading or copying the box...<br />
 Extracting box...te: 5410k/s, Estimated time remaining: --:--:--)<br />
-Successfully added box 'precise32' with provider 'virtualbox'!<br />
+Successfully added box 'trusty64' with provider 'virtualbox'!<br />
 </td>
 </tr>
 </table>
@@ -92,19 +92,19 @@ Successfully added box 'precise32' with provider 'virtualbox'!<br />
 <tr>
 <td>
 administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>vagrant box list</b><br />
-precise32 (virtualbox)<br />
+trusty64 (virtualbox)<br />
 </td>
 </tr>
 </table>
 
 <h2>Creating New Virtual Machine</h2>
 
-<p>We should initialize new virtual machine for our usage based on the precise32 box we installed earlier, from the folder already created for this virtual machine OpenDSA, we should initialize the virtual machine there.</p>
+<p>We should initialize new virtual machine for our usage based on the trusty64 box we installed earlier, from the folder already created for this virtual machine OpenDSA, we should initialize the virtual machine there.</p>
 
 <table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
 <tr>
 <td>
-administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>vagrant init precise32</b><br />
+administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>vagrant init trusty64</b><br />
 A `Vagrantfile` has been placed in this directory. You are now<br />
 ready to `vagrant up` your first virtual environment! Please read<br />
 the comments in the Vagrantfile as well as documentation on<br />
@@ -150,7 +150,7 @@ administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>chmod</b><b> +x configure-im
 <td>
 administrator@host01:~/Vagrant/Projects/OpenDSA$ <b>vagrant up</b><br />
 Bringing machine 'default' up with 'virtualbox'provider...<br />
-[default] Importing base box 'precise32'...<br />
+[default] Importing base box 'trusty64'...<br />
 [default] Matching MAC address for NAT networking...<br />
 [default] Setting the name of the VM...<br />
 [default] Clearing any previously set forwarded ports...<br />
@@ -184,7 +184,7 @@ Welcome to Ubuntu 12.04 LTS (GNU/Linux 3.2.0-23-generic-pae i686)<br />
 * Documentation:https://help.ubuntu.com/<br />
 Welcome to your Vagrant-built virtual machine.<br />
 Last login: Fri Sep 14 06:22:31 2012 from 10.0.2.2<br />
-vagrant@precise32:~$<br />
+vagrant@trusty64:~$<br />
 </td>
 </tr>
 </table>
@@ -194,10 +194,10 @@ vagrant@precise32:~$<br />
 <table style="font-family:'Courier New';font-size:small;padding:5px 100px 5px 5px;border:1px solid black">
 <tr>
 <td>
-vagrant@precise32:~$ <b>exit</b><br />
+vagrant@trusty64:~$ <b>exit</b><br />
 logout<br />
 There are stopped jobs.<br />
-vagrant@precise32:~$ <b>exit</b><br />
+vagrant@trusty64:~$ <b>exit</b><br />
 logout<br />
 Connection to 127.0.0.1 closed.<br />
 <br />

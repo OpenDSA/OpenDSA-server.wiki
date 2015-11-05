@@ -191,9 +191,9 @@ Enter password to be used for sudo commands:<b>vagrant</b><br />
 </tr>
 </table>
 
-<h2>Suspending and Shutting Down Virtual Machine</h2>
+<h2>Access OpenDSA-server</h2>
 
-<p>After you finish your working, you need either to suspend and resume your virtual machine or turn it off; you can use one of the following commands upon your choice.</p>
+<p>Now you can access OpenDSA-server through http://192.168.33.10:8080/</p>
 
 <h2>Suspending and Shutting Down Virtual Machine</h2>
 
